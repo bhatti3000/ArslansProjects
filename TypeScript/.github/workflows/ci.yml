@@ -20,12 +20,16 @@ jobs:
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: TypeScript/package-lock.json
 
       - name: Install dependencies
         run: npm ci
+        working-directory: TypeScript
 
       - name: TypeScript build check
         run: npm run build
+        working-directory: TypeScript
 
       - name: Run unit tests
         run: npm test
+        working-directory: TypeScript
