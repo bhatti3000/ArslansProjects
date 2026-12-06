@@ -1,0 +1,139 @@
+# TypeScript System Monitor
+
+
+A command-line system monitoring application built with TypeScript and
+Node.js. It reports CPU and memory usage and classifies each resource's
+health as **Healthy**, **Warning**, or **Critical**.
+
+## Features
+
+-   **CPU monitoring:** measures CPU usage by sampling CPU time over a
+    one-second interval.
+-   **Memory monitoring:** reports total, used, and free system memory,
+    as well as RAM usage percentage.
+-   **Health classification:** assigns a status based on configurable
+    usage thresholds.
+-   **Automated tests:** uses Vitest to test the health classification
+    logic.
+-   **Continuous integration:** GitHub Actions runs the TypeScript build
+    check and unit tests on pushes and pull requests targeting `main`.
+
+## Health thresholds
+
+  Usage                   Status
+  ----------------------- ----------
+  Below 70%               Healthy
+  70% to 90%, inclusive   Warning
+  Above 90%               Critical
+
+These thresholds are implemented in `src/health-check.ts`.
+
+## Project structure
+
+``` text
+TypeScript/
+├── src/
+│   ├── cpu-monitor.ts
+│   ├── memory-monitor.ts
+│   ├── health-check.ts
+│   ├── types.ts
+│   └── index.ts
+├── tests/
+│   └── health-check.test.ts
+├── package.json
+├── package-lock.json
+└── tsconfig.json
+```
+
+The GitHub Actions workflow is stored at the repository root:
+
+``` text
+.github/
+└── workflows/
+    └── ci.yml
+```
+
+The workflow runs the Node.js project commands from the `TypeScript`
+directory.
+
+## Requirements
+
+-   Node.js 22 or later
+-   npm
+
+## Installation
+
+From the repository root, open a terminal and run:
+
+``` bash
+cd TypeScript
+npm ci
+```
+
+If you are working with this project as a standalone folder and do not
+have a lockfile, use `npm install` instead.
+
+## Run the application
+
+``` bash
+npm start
+```
+
+The application prints CPU usage, RAM usage, health statuses, and memory
+totals in the terminal.
+
+## Build and type-check
+
+``` bash
+npm run build
+```
+
+This runs the TypeScript compiler in check-only mode (`tsc --noEmit`).
+It verifies the TypeScript code without generating JavaScript output.
+
+## Run tests
+
+``` bash
+npm test
+```
+
+The test suite uses Vitest and checks the health classification
+boundaries, including 70%, 90%, and values above 90%.
+
+## Continuous integration
+
+The GitHub Actions workflow is named **System Monitor CI**. It is
+triggered by:
+
+-   Pushes to the `main` branch
+-   Pull requests targeting the `main` branch
+
+The workflow performs these checks:
+
+1.  Checks out the repository.
+2.  Sets up Node.js 22.
+3.  Installs dependencies with `npm ci`.
+4.  Runs `npm run build`.
+5.  Runs `npm test`.
+
+You can view workflow runs in the [GitHub Actions
+page](https://github.com/bhatti3000/ArslansProjects/actions).
+
+## Technologies
+
+-   TypeScript
+-   Node.js
+-   Node.js `os` module
+-   Vitest
+-   GitHub Actions
+
+## Possible future improvements
+
+-   Add test coverage reporting.
+-   Add configurable warning and critical thresholds.
+-   Export metrics in a machine-readable format.
+-   Add repeated monitoring with a configurable refresh interval.
+-   Add historical metrics and alerting.
+
+## Author
+Muhammad Arslan Majid
