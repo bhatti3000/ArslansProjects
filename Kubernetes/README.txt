@@ -1,3 +1,6 @@
+A Kubernetes and Azure DevOps project focused on deploying containerised applications using Minikube and Azure Kubernetes Service (AKS). 
+It covers Kubernetes Deployments, ReplicaSets, Pods, Services, NGINX image updates, and application deployment, along with a Jenkins-based CI/CD pipeline using Docker, GitHub integration and Groovy scripts.
+
 PREREQUISITES:
 -------------
 - Virtualization is enabled
