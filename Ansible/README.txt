@@ -1,4 +1,5 @@
-An AWS-based infrastructure automation project using Ansible to configure and manage multiple EC2 Linux servers. It includes SSH key management, automated server provisioning, package installation, hostname configuration, web service setup, and HTML deployment through Ansible playbooks.
+An AWS-based infrastructure automation project using Ansible to configure and manage multiple EC2 Linux servers.
+It includes SSH key management, automated server provisioning, package installation, hostname configuration, web service setup, and HTML deployment through Ansible playbooks.
 
 ################################################################################
 
