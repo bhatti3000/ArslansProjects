@@ -1,9 +1,9 @@
 # TypeScript System Monitor
 
 
-A command-line system monitoring application built with TypeScript and
-Node.js. It reports CPU and memory usage and classifies each resource's
-health as **Healthy**, **Warning**, or **Critical**.
+A command-line system monitoring application built with TypeScript and Node.js. 
+It monitors CPU and memory usage, classifies resource health as Healthy, Warning, or Critical, 
+and includes automated tests and GitHub Actions CI/CD integration for build checks and unit testing on pushes and pull requests targeting main.
 
 ## Features
 
