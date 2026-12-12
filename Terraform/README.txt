@@ -2,8 +2,6 @@ An AWS static website hosting project using Terraform to provision and configure
 It automates website file uploads, public-read permissions, and index/error page configuration, creating a functional static website hosted on AWS. 
 The project demonstrates practical Infrastructure as Code (IaC), AWS S3 automation and cloud infrastructure management.
 
-
-
 What This Project Does:
 -------------------------
 - Creates an S3 bucket using Terraform in AWS
