@@ -1,0 +1,80 @@
+[
+  {
+    "id": "TC-005",
+    "title": "Verify text entry and editing in the Username field",
+    "objective": "Check whether the Username field supports entering, editing and clearing text.",
+    "steps": [
+      {
+        "action": "fill",
+        "elementId": "user-name",
+        "valueKey": "usernameInitial"
+      },
+      {
+        "action": "assertValue",
+        "elementId": "user-name",
+        "valueKey": "usernameInitial"
+      },
+      {
+        "action": "fill",
+        "elementId": "user-name",
+        "valueKey": "usernameEdited"
+      },
+      {
+        "action": "assertValue",
+        "elementId": "user-name",
+        "valueKey": "usernameEdited"
+      },
+      {
+        "action": "clear",
+        "elementId": "user-name"
+      },
+      {
+        "action": "assertValue",
+        "elementId": "user-name",
+        "expected": ""
+      }
+    ]
+  },
+  {
+    "id": "TC-006",
+    "title": "Verify password entry and masking",
+    "objective": "Check whether the Password field accepts input and conceals entered characters.",
+    "steps": [
+      {
+        "action": "assertAttribute",
+        "elementId": "password",
+        "attribute": "type",
+        "expected": "password"
+      },
+      {
+        "action": "fill",
+        "elementId": "password",
+        "valueKey": "passwordInitial"
+      },
+      {
+        "action": "assertValue",
+        "elementId": "password",
+        "valueKey": "passwordInitial"
+      },
+      {
+        "action": "fill",
+        "elementId": "password",
+        "valueKey": "passwordEdited"
+      },
+      {
+        "action": "assertValue",
+        "elementId": "password",
+        "valueKey": "passwordEdited"
+      },
+      {
+        "action": "clear",
+        "elementId": "password"
+      },
+      {
+        "action": "assertValue",
+        "elementId": "password",
+        "expected": ""
+      }
+    ]
+  }
+]

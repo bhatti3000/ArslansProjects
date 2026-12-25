@@ -1,0 +1,35 @@
+{
+  "executionDate": "2026-12-25T14:21:17.498Z",
+  "pageUrl": "https://www.saucedemo.com/",
+  "totalPlanned": 13,
+  "totalReady": 4,
+  "passed": 4,
+  "failed": 0,
+  "skipped": 9,
+  "results": [
+    {
+      "id": "TC-001",
+      "title": "Verify login page loads with the correct title",
+      "status": "passed",
+      "durationMs": 1339
+    },
+    {
+      "id": "TC-002",
+      "title": "Verify Username field properties",
+      "status": "passed",
+      "durationMs": 590
+    },
+    {
+      "id": "TC-003",
+      "title": "Verify Password field properties",
+      "status": "passed",
+      "durationMs": 483
+    },
+    {
+      "id": "TC-004",
+      "title": "Verify Login button properties",
+      "status": "passed",
+      "durationMs": 455
+    }
+  ]
+}

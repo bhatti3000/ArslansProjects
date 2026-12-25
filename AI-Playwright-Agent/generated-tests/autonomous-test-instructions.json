@@ -1,0 +1,115 @@
+[
+  {
+    "id": "TC-001",
+    "title": "Verify login page loads with the correct title",
+    "objective": "Verify that the inspected login page is accessible and displays the expected browser title.",
+    "steps": [
+      {
+        "action": "assertTitle",
+        "expected": "Swag Labs"
+      },
+      {
+        "action": "assertVisible",
+        "elementId": "user-name"
+      },
+      {
+        "action": "assertVisible",
+        "elementId": "password"
+      },
+      {
+        "action": "assertVisible",
+        "elementId": "login-button"
+      }
+    ]
+  },
+  {
+    "id": "TC-002",
+    "title": "Verify Username field properties",
+    "objective": "Verify that the Username field has the expected input type, placeholder, accessible name and enabled state.",
+    "steps": [
+      {
+        "action": "assertVisible",
+        "elementId": "user-name"
+      },
+      {
+        "action": "assertAttribute",
+        "elementId": "user-name",
+        "attribute": "type",
+        "expected": "text"
+      },
+      {
+        "action": "assertAttribute",
+        "elementId": "user-name",
+        "attribute": "placeholder",
+        "expected": "Username"
+      },
+      {
+        "action": "assertAccessibleName",
+        "elementId": "user-name",
+        "expected": "Username"
+      },
+      {
+        "action": "assertEnabled",
+        "elementId": "user-name"
+      }
+    ]
+  },
+  {
+    "id": "TC-003",
+    "title": "Verify Password field properties",
+    "objective": "Verify that the Password field has the expected input type, placeholder, accessible name and enabled state.",
+    "steps": [
+      {
+        "action": "assertVisible",
+        "elementId": "password"
+      },
+      {
+        "action": "assertAttribute",
+        "elementId": "password",
+        "attribute": "type",
+        "expected": "password"
+      },
+      {
+        "action": "assertAttribute",
+        "elementId": "password",
+        "attribute": "placeholder",
+        "expected": "Password"
+      },
+      {
+        "action": "assertAccessibleName",
+        "elementId": "password",
+        "expected": "Password"
+      },
+      {
+        "action": "assertEnabled",
+        "elementId": "password"
+      }
+    ]
+  },
+  {
+    "id": "TC-004",
+    "title": "Verify Login button properties",
+    "objective": "Verify that the Login button is present, correctly identified and enabled.",
+    "steps": [
+      {
+        "action": "assertVisible",
+        "elementId": "login-button"
+      },
+      {
+        "action": "assertAttribute",
+        "elementId": "login-button",
+        "attribute": "type",
+        "expected": "submit"
+      },
+      {
+        "action": "assertAccessibleName",
+        "elementId": "login-button",
+        "expected": "Login"
+      },
+      {
+        "action": "assertEnabled",
+        "elementId": "login-button"
+      }
+    ]
+  }
+]

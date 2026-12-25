@@ -1,0 +1,124 @@
+{
+  "pageUrl": "https://www.saucedemo.com/",
+  "pageTitle": "Swag Labs",
+  "totalAvailableTests": 13,
+  "selectedTests": [
+    {
+      "id": "TC-001",
+      "title": "Verify login page loads with the correct title",
+      "objective": "Verify that the inspected login page is accessible and displays the expected browser title.",
+      "priority": "high",
+      "automationStatus": "ready",
+      "reason": "The inspection confirms the URL, browser title 'Swag Labs' and all three login controls. These provide explicit assertions for a foundational smoke test without external test data.",
+      "executionOrder": 1
+    },
+    {
+      "id": "TC-002",
+      "title": "Verify Username field properties",
+      "objective": "Verify that the Username field has the expected input type, placeholder, accessible name and enabled state.",
+      "priority": "high",
+      "automationStatus": "ready",
+      "reason": "The inspection confirms the Username field ID 'user-name', input type 'text', placeholder, accessible name, required state and enabled state. These properties can be asserted directly, and focus behavior can be observed during execution without external data.",
+      "executionOrder": 2
+    },
+    {
+      "id": "TC-003",
+      "title": "Verify Password field properties",
+      "objective": "Verify that the Password field has the expected input type, placeholder, accessible name and enabled state.",
+      "priority": "high",
+      "automationStatus": "ready",
+      "reason": "The inspection confirms the Password field ID 'password', input type 'password', placeholder, accessible name, required state and enabled state. These properties can be asserted directly, and focus behavior can be observed during execution without external data.",
+      "executionOrder": 3
+    },
+    {
+      "id": "TC-004",
+      "title": "Verify Login button properties",
+      "objective": "Verify that the Login button is present, correctly identified and enabled.",
+      "priority": "high",
+      "automationStatus": "ready",
+      "reason": "The inspection confirms that the Login control has ID 'login-button', accessible name 'Login', input type 'submit', role 'button' and disabled state false. All expected properties can be verified without submitting credentials.",
+      "executionOrder": 4
+    },
+    {
+      "id": "TC-005",
+      "title": "Verify text entry and editing in the Username field",
+      "objective": "Check whether the Username field supports entering, editing and clearing text.",
+      "priority": "high",
+      "automationStatus": "needs_test_data",
+      "reason": "The inspection identifies an enabled text input suitable for interaction testing. A supplied username is required to verify text entry, display, editing and clearing, none of which has been demonstrated by the inspection.",
+      "executionOrder": 5
+    },
+    {
+      "id": "TC-006",
+      "title": "Verify password entry and masking",
+      "objective": "Check whether the Password field accepts input and conceals entered characters.",
+      "priority": "high",
+      "automationStatus": "needs_test_data",
+      "reason": "The inspected password input type provides a basis for checking character concealment. A supplied test password is required to verify actual masking, input acceptance, editing and clearing during execution.",
+      "executionOrder": 6
+    },
+    {
+      "id": "TC-010",
+      "title": "Submit login with supplied valid credentials",
+      "objective": "Verify the login submission behavior using credentials designated as valid by the test data provider.",
+      "priority": "high",
+      "automationStatus": "needs_test_data",
+      "reason": "The inspection confirms the controls necessary for login submission, making this a critical authentication scenario. Valid credentials have not been supplied, and the expected authenticated state or navigation destination must also be confirmed before defining automated success assertions.",
+      "executionOrder": 7
+    },
+    {
+      "id": "TC-011",
+      "title": "Submit login with supplied invalid credentials",
+      "objective": "Determine how the login page handles credentials designated as invalid by the test data provider.",
+      "priority": "high",
+      "automationStatus": "needs_test_data",
+      "reason": "The inspected controls support credential submission, but no designated invalid credential combination is supplied. Authentication failure behavior and expected feedback must also be established before defining automated rejection assertions.",
+      "executionOrder": 8
+    },
+    {
+      "id": "TC-007",
+      "title": "Submit login with both fields empty",
+      "objective": "Determine how the page handles login submission without a username or password.",
+      "priority": "high",
+      "automationStatus": "manual_review",
+      "reason": "Both inspected fields have required state false, and the Login button is enabled. These properties do not establish application-level validation, submission outcomes or expected feedback. Manual review is required to establish the expected behavior.",
+      "executionOrder": 9
+    },
+    {
+      "id": "TC-008",
+      "title": "Submit login with Username populated and Password empty",
+      "objective": "Determine how the page handles login submission when only a username is provided.",
+      "priority": "high",
+      "automationStatus": "manual_review",
+      "reason": "The Password field is enabled and has required state false, but the inspection does not establish how the application handles an omitted password. A supplied username and confirmation of expected validation behavior are required.",
+      "executionOrder": 10
+    },
+    {
+      "id": "TC-009",
+      "title": "Submit login with Username empty and Password populated",
+      "objective": "Determine how the page handles login submission when only a password is provided.",
+      "priority": "high",
+      "automationStatus": "manual_review",
+      "reason": "The Username field is enabled and has required state false, but the inspection does not establish how the application handles an omitted username. A supplied test password and confirmation of expected validation behavior are required.",
+      "executionOrder": 11
+    },
+    {
+      "id": "TC-012",
+      "title": "Verify keyboard navigation between login controls",
+      "objective": "Check keyboard accessibility and focus movement among the detected login controls.",
+      "priority": "medium",
+      "automationStatus": "manual_review",
+      "reason": "The inspection identifies three enabled interactive controls but provides no evidence of keyboard focus order, reverse navigation or visible focus indicators. Manual review is required to assess accessibility behavior and establish reliable assertions.",
+      "executionOrder": 12
+    },
+    {
+      "id": "TC-013",
+      "title": "Verify login submission using the Enter key",
+      "objective": "Determine whether pressing Enter from the Password field initiates login submission.",
+      "priority": "medium",
+      "automationStatus": "manual_review",
+      "reason": "The inspection confirms a submit-type Login control but does not establish form association, Enter-key submission behavior or the resulting authentication outcome. Supplied credentials and confirmation of the expected keyboard submission behavior are required.",
+      "executionOrder": 13
+    }
+  ]
+}

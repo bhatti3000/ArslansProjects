@@ -1,0 +1,18 @@
+{
+  "executionDate": "2026-12-25T14:43:16.766Z",
+  "pageUrl": "https://www.saucedemo.com/",
+  "totalPlanned": 1,
+  "totalReady": 1,
+  "passed": 0,
+  "failed": 1,
+  "skipped": 0,
+  "results": [
+    {
+      "id": "DEMO-001",
+      "title": "Controlled failure: verify an intentionally incorrect page title",
+      "status": "failed",
+      "durationMs": 5896,
+      "error": "\u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"\u001b[7mDefinitely Not \u001b[27mSwag Labs\"\u001b[39m\nReceived: \u001b[31m\"Swag Labs\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 5000ms\u001b[22m\n\u001b[2m    13 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"Swag Labs\"\u001b[22m\n"
+    }
+  ]
+}

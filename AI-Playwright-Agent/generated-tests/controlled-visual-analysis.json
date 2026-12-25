@@ -1,0 +1,35 @@
+{
+  "analysisDate": "2026-12-25T14:44:46.288Z",
+  "sourceReport": "generated-tests/controlled-failure-report.json",
+  "totalFailures": 1,
+  "analysed": 1,
+  "screenshotsMissing": [],
+  "analyses": [
+    {
+      "id": "DEMO-001",
+      "title": "Controlled failure: verify an intentionally incorrect page title",
+      "category": "test_automation_issue",
+      "visualObservations": [
+        "The page displays a centered \"Swag Labs\" heading.",
+        "The login form contains empty Username and Password fields and a green Login button.",
+        "A panel below the login form displays accepted usernames and password information.",
+        "No visible application errors, loading indicators, or error dialogs are present."
+      ],
+      "rootCause": "The test intentionally asserts an incorrect page title, expecting \"Definitely Not Swag Labs\" instead of the actual document title \"Swag Labs\". The assertion failed as designed. The supplied evidence does not indicate an application defect or environment issue.",
+      "confidence": "high",
+      "evidence": [
+        "The test title explicitly identifies this as a controlled failure involving an intentionally incorrect page title.",
+        "The Playwright toHaveTitle assertion expected \"Definitely Not Swag Labs\" but received \"Swag Labs\".",
+        "The assertion timed out after 5000 ms, with the call log reporting 13 resolutions of the HTML element and the unexpected title value.",
+        "The visible \"Swag Labs\" heading is consistent with the document title reported by Playwright, although the screenshot does not independently show the browser document title."
+      ],
+      "recommendedActions": [
+        "If the test is intended to pass, update the assertion to await expect(page).toHaveTitle('Swag Labs');",
+        "If the controlled failure is intentional, mark it as an expected failure using Playwright's test.fail() or isolate it from the regular regression suite.",
+        "Verify that the failure-reporting mechanism correctly captures and classifies this intentional assertion mismatch.",
+        "Do not increase the assertion timeout, as the evidence indicates an incorrect expected value rather than a timing issue."
+      ],
+      "screenshotPath": "artifacts\\execution\\DEMO-001-failure.png"
+    }
+  ]
+}

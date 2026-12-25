@@ -1,0 +1,15 @@
+# Environment variables and API secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Playwright results
+test-results/
+playwright-report/
+artifacts/

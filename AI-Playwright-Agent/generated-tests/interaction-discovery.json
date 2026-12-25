@@ -1,0 +1,59 @@
+{
+  "url": "https://www.saucedemo.com/",
+  "title": "Swag Labs",
+  "discoveredAt": "2026-12-25T18:13:40.343Z",
+  "totalElements": 3,
+  "elements": [
+    {
+      "tagName": "input",
+      "type": "text",
+      "selector": "#user-name",
+      "accessibleName": "Username",
+      "text": "",
+      "placeholder": "Username",
+      "name": "user-name",
+      "inputValue": "",
+      "visible": true,
+      "enabled": true,
+      "availableActions": [
+        "fill",
+        "clear"
+      ],
+      "risk": "low",
+      "requiresApproval": false
+    },
+    {
+      "tagName": "input",
+      "type": "password",
+      "selector": "#password",
+      "accessibleName": "Password",
+      "text": "",
+      "placeholder": "Password",
+      "name": "password",
+      "visible": true,
+      "enabled": true,
+      "availableActions": [
+        "fill",
+        "clear"
+      ],
+      "risk": "low",
+      "requiresApproval": false
+    },
+    {
+      "tagName": "input",
+      "type": "submit",
+      "selector": "#login-button",
+      "accessibleName": "Login",
+      "text": "",
+      "name": "login-button",
+      "inputValue": "Login",
+      "visible": true,
+      "enabled": true,
+      "availableActions": [
+        "click"
+      ],
+      "risk": "high",
+      "requiresApproval": true
+    }
+  ]
+}

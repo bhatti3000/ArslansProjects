@@ -1,0 +1,210 @@
+[
+  {
+    "id": "TC-001",
+    "title": "Verify login page loads with the correct title",
+    "objective": "Verify that the inspected login page is accessible and displays the expected browser title.",
+    "priority": "high",
+    "steps": [
+      "Navigate to https://www.saucedemo.com/.",
+      "Observe the browser page title.",
+      "Verify that the Username field, Password field and Login button are present."
+    ],
+    "expectedResult": "The page loads with the title 'Swag Labs' and contains the Username field, Password field and Login button.",
+    "evidenceBasis": "The inspection reports the URL https://www.saucedemo.com/, the title 'Swag Labs' and three detected controls.",
+    "requiresTestData": false
+  },
+  {
+    "id": "TC-002",
+    "title": "Verify Username field properties",
+    "objective": "Verify that the Username field has the expected input type, placeholder, accessible name and enabled state.",
+    "priority": "high",
+    "steps": [
+      "Open the login page.",
+      "Locate the Username field.",
+      "Verify its placeholder and accessible name.",
+      "Inspect its input type, required state and disabled state.",
+      "Click the field to check whether it receives focus."
+    ],
+    "expectedResult": "The field has the placeholder 'Username', accessible name 'Username', input type 'text', required state false and disabled state false. Focus behavior must be confirmed during test execution.",
+    "evidenceBasis": "The inspection identifies an input with ID 'user-name', type 'text', role 'textbox', placeholder 'Username', accessible name 'Username', required false and disabled false.",
+    "requiresTestData": false
+  },
+  {
+    "id": "TC-003",
+    "title": "Verify Password field properties",
+    "objective": "Verify that the Password field has the expected input type, placeholder, accessible name and enabled state.",
+    "priority": "high",
+    "steps": [
+      "Open the login page.",
+      "Locate the Password field.",
+      "Verify its placeholder and accessible name.",
+      "Inspect its input type, required state and disabled state.",
+      "Click the field to check whether it receives focus."
+    ],
+    "expectedResult": "The field has the placeholder 'Password', accessible name 'Password', input type 'password', required state false and disabled state false. Focus behavior must be confirmed during test execution.",
+    "evidenceBasis": "The inspection identifies an input with ID 'password', type 'password', role 'textbox', placeholder 'Password', accessible name 'Password', required false and disabled false.",
+    "requiresTestData": false
+  },
+  {
+    "id": "TC-004",
+    "title": "Verify Login button properties",
+    "objective": "Verify that the Login button is present, correctly identified and enabled.",
+    "priority": "high",
+    "steps": [
+      "Open the login page.",
+      "Locate the Login button.",
+      "Verify its accessible name.",
+      "Inspect its input type, role and disabled state."
+    ],
+    "expectedResult": "The control has the accessible name 'Login', input type 'submit', role 'button' and disabled state false.",
+    "evidenceBasis": "The inspection identifies an input with ID 'login-button', type 'submit', role 'button', accessible name 'Login' and disabled false.",
+    "requiresTestData": false
+  },
+  {
+    "id": "TC-005",
+    "title": "Verify text entry and editing in the Username field",
+    "objective": "Check whether the Username field supports entering, editing and clearing text.",
+    "priority": "high",
+    "steps": [
+      "Open the login page.",
+      "Click the Username field.",
+      "Enter a supplied username.",
+      "Observe the entered text.",
+      "Edit the entered text.",
+      "Clear the field."
+    ],
+    "expectedResult": "The Username field is configured as an enabled text input. Its ability to accept, display, edit and clear text must be confirmed during test execution.",
+    "evidenceBasis": "The Username field is identified as an enabled input of type 'text'. Runtime input and editing behavior are not included in the inspection.",
+    "requiresTestData": true
+  },
+  {
+    "id": "TC-006",
+    "title": "Verify password entry and masking",
+    "objective": "Check whether the Password field accepts input and conceals entered characters.",
+    "priority": "high",
+    "steps": [
+      "Open the login page.",
+      "Click the Password field.",
+      "Enter a supplied test password.",
+      "Observe how the entered characters are displayed.",
+      "Edit the entered password.",
+      "Clear the field."
+    ],
+    "expectedResult": "The Password field is configured as a password input, which indicates that entered characters should be concealed. Actual masking, input acceptance, editing and clearing behavior must be confirmed during test execution.",
+    "evidenceBasis": "The inspection identifies the Password field as an enabled input of type 'password'.",
+    "requiresTestData": true
+  },
+  {
+    "id": "TC-007",
+    "title": "Submit login with both fields empty",
+    "objective": "Determine how the page handles login submission without a username or password.",
+    "priority": "high",
+    "steps": [
+      "Open the login page.",
+      "Ensure the Username field is empty.",
+      "Ensure the Password field is empty.",
+      "Click the Login button.",
+      "Observe the resulting page state and any validation feedback."
+    ],
+    "expectedResult": "The Login button is enabled, and neither field is marked as required in the inspection. The submission outcome, validation behavior and any feedback must be confirmed during test execution.",
+    "evidenceBasis": "Both input fields have required false and disabled false. The Login button has type 'submit' and disabled false. No submission outcome or validation messages are included in the inspection.",
+    "requiresTestData": false
+  },
+  {
+    "id": "TC-008",
+    "title": "Submit login with Username populated and Password empty",
+    "objective": "Determine how the page handles login submission when only a username is provided.",
+    "priority": "high",
+    "steps": [
+      "Open the login page.",
+      "Enter a supplied username in the Username field.",
+      "Leave the Password field empty.",
+      "Click the Login button.",
+      "Observe the resulting page state and any validation feedback."
+    ],
+    "expectedResult": "The submission outcome and any validation feedback for an empty Password field must be confirmed during test execution.",
+    "evidenceBasis": "The inspection identifies enabled Username and Password fields and an enabled Login submit button. The Password field has required false. Application-level validation behavior is not provided.",
+    "requiresTestData": true
+  },
+  {
+    "id": "TC-009",
+    "title": "Submit login with Username empty and Password populated",
+    "objective": "Determine how the page handles login submission when only a password is provided.",
+    "priority": "high",
+    "steps": [
+      "Open the login page.",
+      "Leave the Username field empty.",
+      "Enter a supplied test password in the Password field.",
+      "Click the Login button.",
+      "Observe the resulting page state and any validation feedback."
+    ],
+    "expectedResult": "The submission outcome and any validation feedback for an empty Username field must be confirmed during test execution.",
+    "evidenceBasis": "The inspection identifies enabled Username and Password fields and an enabled Login submit button. The Username field has required false. Application-level validation behavior is not provided.",
+    "requiresTestData": true
+  },
+  {
+    "id": "TC-010",
+    "title": "Submit login with supplied valid credentials",
+    "objective": "Verify the login submission behavior using credentials designated as valid by the test data provider.",
+    "priority": "high",
+    "steps": [
+      "Open the login page.",
+      "Enter the supplied valid username in the Username field.",
+      "Enter the corresponding supplied valid password in the Password field.",
+      "Click the Login button.",
+      "Observe the resulting page state and authentication outcome."
+    ],
+    "expectedResult": "The authentication outcome, subsequent page state and any navigation or feedback must be confirmed during test execution. The inspection does not establish the successful login behavior.",
+    "evidenceBasis": "The inspection identifies a Username text input, Password input and Login submit button. No credentials, authentication rules or post-login page information are provided.",
+    "requiresTestData": true
+  },
+  {
+    "id": "TC-011",
+    "title": "Submit login with supplied invalid credentials",
+    "objective": "Determine how the login page handles credentials designated as invalid by the test data provider.",
+    "priority": "high",
+    "steps": [
+      "Open the login page.",
+      "Enter the supplied invalid credential combination in the Username and Password fields.",
+      "Click the Login button.",
+      "Observe the resulting page state and any authentication feedback."
+    ],
+    "expectedResult": "The authentication outcome, page state and any feedback must be confirmed during test execution. No specific rejection behavior or error message is established by the inspection.",
+    "evidenceBasis": "The inspection identifies the controls necessary to submit credentials but provides no authentication rules, failure behavior or error messages.",
+    "requiresTestData": true
+  },
+  {
+    "id": "TC-012",
+    "title": "Verify keyboard navigation between login controls",
+    "objective": "Check keyboard accessibility and focus movement among the detected login controls.",
+    "priority": "medium",
+    "steps": [
+      "Open the login page.",
+      "Use the Tab key to move focus through the page controls.",
+      "Observe whether the Username field, Password field and Login button can receive keyboard focus.",
+      "Observe the focus sequence.",
+      "Use Shift+Tab to move focus in reverse.",
+      "Observe whether the focused control can be visually identified."
+    ],
+    "expectedResult": "Keyboard focusability, focus order, reverse navigation and visible focus indicators must be confirmed during test execution. The inspection does not establish keyboard navigation behavior.",
+    "evidenceBasis": "The inspection identifies three enabled controls with textbox or button roles. Tab order and focus styling are not provided.",
+    "requiresTestData": false
+  },
+  {
+    "id": "TC-013",
+    "title": "Verify login submission using the Enter key",
+    "objective": "Determine whether pressing Enter from the Password field initiates login submission.",
+    "priority": "medium",
+    "steps": [
+      "Open the login page.",
+      "Enter a supplied username in the Username field.",
+      "Enter the corresponding supplied test password in the Password field.",
+      "Keep focus in the Password field.",
+      "Press the Enter key.",
+      "Observe whether a submission occurs and record the resulting page state."
+    ],
+    "expectedResult": "Whether pressing Enter initiates login submission and the resulting authentication behavior must be confirmed during test execution.",
+    "evidenceBasis": "The inspection identifies Username and Password inputs and a Login control of type 'submit'. Form association and keyboard submission behavior are not established by the inspection.",
+    "requiresTestData": true
+  }
+]

@@ -6,15 +6,38 @@
   "scripts": {
     "dev": "tsx src/index.ts",
     "build": "tsc",
-    "start": "node dist/index.js"
+    "start": "node dist/index.js",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report",
+    "test:ai": "tsx src/testAI.ts",
+    "test:convert": "tsx src/generator/playwrightTestGenerator.ts",
+    "test:login": "playwright test tests/sauceDemo.login.spec.ts --headed",
+    "test:plan": "tsx src/generator/testPlanner.ts",
+    "test:execute": "tsx src/executor/testExecutor.ts",
+    "test:analyze": "tsx src/analyzer/failureAnalyzer.ts",
+    "test:visual": "tsx src/analyzer/visualFailureAnalyzer.ts",
+    "test:visual:demo": "tsx src/analyzer/controlledFailureDemo.ts",
+    "test:autonomous:generate": "tsx src/generator/autonomousTestGenerator.ts",
+    "test:interaction:generate": "tsx src/generator/interactionTestGenerator.ts",
+    "test:interaction:discover": "tsx src/discoverInteractions.ts",
+    "test:interaction:plan": "tsx src/planInteractions.ts",
+    "test:interaction:generate:ai": "tsx src/generator/aiInteractionTestGenerator.ts",
+    "test:generate": "tsx src/generateTestCases.ts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "openai": "^7.82.1",
+    "zod": "^4.6.7"
   }
 }

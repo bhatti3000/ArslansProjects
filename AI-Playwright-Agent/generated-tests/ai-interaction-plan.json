@@ -1,0 +1,46 @@
+{
+  "pageUrl": "https://www.saucedemo.com/",
+  "pageTitle": "Swag Labs",
+  "generatedAt": "2026-12-25T18:20:28.157Z",
+  "interactions": [
+    {
+      "elementSelector": "#user-name",
+      "accessibleName": "Username",
+      "testObjective": "Verify that the username field accepts synthetic text and can be cleared.",
+      "priority": "high",
+      "reason": "The username field is visible, enabled, low-risk, and supports fill and clear actions without requiring approval.",
+      "actions": [
+        {
+          "action": "fill",
+          "value": "test-user-01"
+        },
+        {
+          "action": "clear"
+        }
+      ]
+    },
+    {
+      "elementSelector": "#password",
+      "accessibleName": "Password",
+      "testObjective": "Verify that the password field accepts synthetic input and can be cleared.",
+      "priority": "high",
+      "reason": "The password field is visible, enabled, low-risk, and supports fill and clear actions without requiring approval or form submission.",
+      "actions": [
+        {
+          "action": "fill",
+          "value": "TestOnly123!"
+        },
+        {
+          "action": "clear"
+        }
+      ]
+    }
+  ],
+  "rejectedElements": [
+    {
+      "elementSelector": "#login-button",
+      "accessibleName": "Login",
+      "reason": "Excluded because risk is high and approval is required."
+    }
+  ]
+}
